@@ -67,7 +67,7 @@ const CONCERTS_DATA = [
   {"date":"2027-02-14","artist":"Ingested","support":"Psycroptic, Netherwalker, Tracheotomy","city":"London","country":"UK","venue":"The Underworld","tour":"20th Anniversary EU/UK Tour 2027","ticketUrl":"https://lnk.to/Ingested2027-London"},
 
   // === CONTENTION - NUCLEAR WINTER UK/IRELAND 2027 ===
-  {"date":"2027-01-22","artist":"Contention","support":"","city":"Southampton","country":"UK","venue":"Joiners","tour":"Nuclear Winter UK/IRELAND 2027","ticketUrl":"https://lnk.to/CONTENTION-SOUTHAMPTON27"},
+  {"date":"2027-01-22","artist":"Contention","support":"","city":"Southampton","country":"UK","venue":"Joiners","tour":"Nuclear Winter UK/IRELAND 2027","ticketUrl":"https://lnk.to/CONTENTION-SOUTHAMPTON27","soldOut":true},
   {"date":"2027-01-23","artist":"Contention","support":"","city":"London","country":"UK","venue":"Reality Unfolds @ New Cross Inn","tour":"Nuclear Winter UK/IRELAND 2027","ticketUrl":"https://www.instagram.com/realityunfoldsfest/"},
   {"date":"2027-01-24","artist":"Contention","support":"","city":"Swansea","country":"UK","venue":"Bunkhouse","tour":"Nuclear Winter UK/IRELAND 2027","ticketUrl":"https://lnk.to/CONTENTION-SWANSEA27"},
   {"date":"2027-01-25","artist":"Contention","support":"","city":"Dublin","country":"Ireland","venue":"Grand Social","tour":"Nuclear Winter UK/IRELAND 2027","ticketUrl":"https://lnk.to/CONTENTION-DUBLIN27"},
