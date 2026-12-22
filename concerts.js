@@ -312,7 +312,7 @@ const CONCERTS_DATA = [
   // === MINISTRY - HATE TO GO - GOODBYE EUROPE 2027 ===
   {"date":"2027-04-02","artist":"Ministry","support":"Die Krupps","city":"Utrecht","country":"Netherlands","venue":"Ronda","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"","soldOut":true},
   {"date":"2027-04-03","artist":"Ministry","support":"Die Krupps","city":"Saarbrücken","country":"Germany","venue":"Garage","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-SAAR27"},
-  {"date":"2027-04-04","artist":"Ministry","support":"Die Krupps","city":"Brussels","country":"Belgium","venue":"Ancienne Belgique","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-BRUSSELS27"},
+  {"date":"2027-04-04","artist":"Ministry","support":"Die Krupps","city":"Brussels","country":"Belgium","venue":"Ancienne Belgique","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"","soldOut":true},
   {"date":"2027-04-06","artist":"Ministry","support":"Die Krupps","city":"Manchester","country":"UK","venue":"o2 Victoria Warehouse","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-MANC27"},
   {"date":"2027-04-07","artist":"Ministry","support":"Die Krupps","city":"Dublin","country":"Ireland","venue":"3Olympia","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-DUBLIN27"},
   {"date":"2027-04-09","artist":"Ministry","support":"Die Krupps","city":"Nottingham","country":"UK","venue":"Rock City","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-NOTTS27"},
@@ -323,7 +323,7 @@ const CONCERTS_DATA = [
   {"date":"2027-04-17","artist":"Ministry","support":"Die Krupps","city":"Lausanne","country":"Switzerland","venue":"Docks","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-LAUSANNE27"},
   {"date":"2027-04-18","artist":"Ministry","support":"Die Krupps","city":"Munich","country":"Germany","venue":"Tonhalle","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-MUNICH27"},
   {"date":"2027-04-19","artist":"Ministry","support":"Die Krupps","city":"Vienna","country":"Austria","venue":"Gasometer","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-VIENNA27"},
-  {"date":"2027-04-21","artist":"Ministry","support":"Die Krupps","city":"Prague","country":"Czech Republic","venue":"Forum Karlín","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-PRAGUE27"},
+  {"date":"2027-04-21","artist":"Ministry","support":"Die Krupps","city":"Prague","country":"Czech Republic","venue":"Forum Karlín","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"","soldOut":true},
   {"date":"2027-04-22","artist":"Ministry","support":"Die Krupps","city":"Warsaw","country":"Poland","venue":"Progresja","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-WARSAW27"},
   {"date":"2027-04-24","artist":"Ministry","support":"Die Krupps","city":"Berlin","country":"Germany","venue":"Columbiahalle","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-BERLIN27"},
   {"date":"2027-04-25","artist":"Ministry","support":"Die Krupps","city":"Hamburg","country":"Germany","venue":"Grosse Freiheit 36","tour":"HATE TO GO - GOODBYE EUROPE 2027","ticketUrl":"https://lnk.to/MINISTRY-HAMBURG27"},
